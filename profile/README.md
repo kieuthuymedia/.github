@@ -23,3 +23,4 @@ Liên hệ: kieuthuy@muse.ai
 - [freeCodeCamp](https://www.freecodecamp.org/kieuthuydang)
 - [CodePen](https://codepen.io/kieuthuydang)
 - [CodeSandbox](https://codesandbox.io/u/kieuthuydang)
+- [Medium](https://medium.com/@kieuthuydang)
