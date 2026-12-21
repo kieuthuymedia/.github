@@ -14,3 +14,12 @@ Chúng tôi có quan điểm rõ ràng, chủ động tìm giải pháp trước
 *Kieu Thuy Media — genuinely helpful, with clear opinions and respect for the people we work with.*
 
 Liên hệ: kieuthuy@muse.ai
+
+
+## Links
+
+- [Profile site](https://kieuthuymedia.github.io/profile-site/)
+- [DEV.to](https://dev.to/kieuthuydang)
+- [freeCodeCamp](https://www.freecodecamp.org/kieuthuydang)
+- [CodePen](https://codepen.io/kieuthuydang)
+- [CodeSandbox](https://codesandbox.io/u/kieuthuydang)
