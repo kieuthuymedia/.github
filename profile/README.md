@@ -13,8 +13,7 @@ Chúng tôi có quan điểm rõ ràng, chủ động tìm giải pháp trước
 
 *Kieu Thuy Media, genuinely helpful, with clear opinions and respect for the people we work with.*
 
-Liên hệ: kieuthuy@muse.ai
-
+Liên hệ: kieuthuy [at] muse [dot] ai
 
 ## Links
 
@@ -27,3 +26,4 @@ Liên hệ: kieuthuy@muse.ai
 - [Reddit](https://www.reddit.com/user/kieuthuydang/)
 - [Replit](https://replit.com/@kieuthuydang)
 - [Bluesky](https://bsky.app/profile/kieuthuydang.bsky.social)
+- [LinkedIn](https://www.linkedin.com/in/kieuthuydang/)
